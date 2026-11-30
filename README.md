@@ -132,15 +132,14 @@ Dashboard: http://127.0.0.1:8501
 - Service availability analysis
 - Automated software testing
 
-## Limitations
+## Scope and Design Considerations
 
-- The current configuration monitors local targets.
-- Automatic monitoring requires an active dashboard session.
-- Availability is calculated from collected samples.
-- Incident durations are estimates based on sample timestamps.
-- Incident analysis uses the latest 10,000 stored samples.
-- Throughput measures observed traffic, not maximum link capacity.
-- Localhost resolution does not measure external DNS performance.
+- Modular architecture designed for local network and service diagnostics.
+- Configurable sampling intervals with session-based monitoring.
+- Service availability and incident duration derived from periodic observations.
+- Historical incident analysis across up to 10,000 recent monitoring samples.
+- Real-time traffic throughput calculated using network interface statistics, rather than maximum link capacity.
+- DNS diagnostics focused on local hostname resolution.
 
 ## Future Improvements
 
@@ -150,4 +149,6 @@ Dashboard: http://127.0.0.1:8501
 - Email and webhook notifications
 - Docker deployment
 - Centralized monitoring infrastructure
+
+
 
